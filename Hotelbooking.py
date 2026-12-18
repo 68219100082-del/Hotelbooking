@@ -73,4 +73,4 @@ if st.button("ยืนยันการจอง"):
     st.write("ราคาต่อห้อง:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
-st.caption("BOOKING MUSIC FESTIVAL")
+st.caption("HOTEL ROOM BOOKING")
