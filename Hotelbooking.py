@@ -55,7 +55,7 @@ price = prices[room]
 total = price * quantity
 
 st.write("ราคาต่อห้อง: ",price,"บาท")
-st.write("จำนวน: ",quantity,"ใบ")
+st.write("จำนวน: ",quantity,"ห้อง")
 st.subheader(f"ยอดรวม{total:,}บาท")
 st.divider()
 #การยืนยันคำสั่งซื้อ
@@ -69,7 +69,7 @@ if st.button("ยืนยันการจอง"):
 
     st.write("ชื่อผู้จอง:",name)
     st.write("ประเภทห้อง:",room)
-    st.write("จำนวน:",quantity,"ใบ")
+    st.write("จำนวน:",quantity,"ห้อง")
     st.write("ราคาต่อห้อง:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
